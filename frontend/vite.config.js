@@ -1,7 +1,9 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
-// https://vite.dev/config/
+// In development the React app runs on :5173 and forwards /api calls to the Express server on :5000.
+// That way the browser sees one origin and we never fight CORS locally.
 export default defineConfig({
   plugins: [react()],
-})
+  server: { port: 5173, proxy: { '/api': 'http://localhost:5000' } },
+});
