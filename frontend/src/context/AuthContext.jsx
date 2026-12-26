@@ -34,7 +34,7 @@ export function AuthProvider({ children }) {
   const authenticate = async (path, payload) => {
     const { data } = await api.post(path, payload);
     localStorage.setItem('pw_token', data.token);
-    setUser(data.user);
+    setUser(data.user);yes
   };
 
   const value = {
