@@ -10,7 +10,8 @@ export default function Navbar() {
       <div className="nav-inner">
         <NavLink to="/" className="brand">PrepWise</NavLink>
         <nav className="nav-links" aria-label="Main">
-          <NavLink to="/" end>Dashboard</NavLink>
+          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/dashboard" end>Dashboard</NavLink>
           <NavLink to="/resume">Resume</NavLink>
           <NavLink to="/interviews" end>History</NavLink>
         </nav>

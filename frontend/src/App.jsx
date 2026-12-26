@@ -3,6 +3,7 @@ import Navbar from './components/Navbar.jsx';
 import ProtectedRoute from './components/ProtectedRoute.jsx';
 import { useAuth } from './context/AuthContext.jsx';
 import Auth from './pages/Auth.jsx';
+import Home from './pages/Home.jsx';
 import Dashboard from './pages/Dashboard.jsx';
 import History from './pages/History.jsx';
 import InterviewRoom from './pages/InterviewRoom.jsx';
@@ -19,8 +20,9 @@ export default function App() {
       <Routes>
         <Route path="/login" element={user ? <Navigate to="/" replace /> : <Auth mode="login" />} />
         <Route path="/register" element={user ? <Navigate to="/" replace /> : <Auth mode="register" />} />
+        <Route path="/" element={<Home />} />
         <Route element={<ProtectedRoute />}>
-          <Route path="/" element={<Dashboard />} />
+          <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/resume" element={<Resume />} />
           <Route path="/interviews" element={<History />} />
           <Route path="/interviews/new" element={<NewInterview />} />
