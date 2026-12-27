@@ -113,8 +113,6 @@ The platform provides a real interview-like experience and helps users improve c
     <td>
       <ul>
         <li>React.js</li>
-        <li>Redux Toolkit</li>
-        <li>Tailwind CSS</li>
         <li>Axios</li>
       </ul>
     </td>
